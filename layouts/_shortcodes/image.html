@@ -2,8 +2,6 @@
 This overrides the theme shortcode (that adds lazysizes and lightgallery)
 We generate a full URL of the image instead of a relative path, so that
 RSS readers can render the image correctly.
-
-It does make use of the loading.svg from the theme though.
 */}}
 {{- $src := cond .IsNamedParams (.Get "src") (.Get 0) -}}
 {{- $caption := cond .IsNamedParams (.Get "caption") (.Get 1) -}}

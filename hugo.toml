@@ -40,8 +40,8 @@ copy = false
 maxShownLines = 5
 [params.page.comment]
 enable = true
+type = "giscus"
 [params.page.comment.giscus]
-enable = true
 repo = "clifordjoshy/clifordjoshy.github.io"
 repoId = "R_kgDOInhGJA"
 category = "Comments"
@@ -69,7 +69,7 @@ rss = 10
 enable = true
 avatarURL = "/avatar.png"
 title = "hello! i'm cliford"
-subtitle = "a developer, tinkerer and automator of minor inconveniences."
+subtitle = "software engineer, public transit enjoyer and serial cat petter"
 typeit = true
 disclaimer = 'i try to write <u><a href="/tags/technical">technical blog posts</a></u>. i also post <u><a href="/tags/personal">life updates</a></u> sometimes.'
 social = true
