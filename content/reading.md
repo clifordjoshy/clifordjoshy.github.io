@@ -103,7 +103,7 @@ _Auto-generated from [BookWyrm](https://bookwyrm.social/user/paperstache/books?s
     display: inline-block;
     padding: 6px 14px;
     font-size: 0.9rem;
-    color: var(--global-link-color, inherit);
+    text-decoration: none !important;
     border: 1px solid currentColor;
     border-radius: 4px;
   }
@@ -156,7 +156,9 @@ document.addEventListener('DOMContentLoaded', function () {
 
 {{- if $hasMore -}}
   <p class="book-shelf-more">
-    <a href="https://bookwyrm.social/user/paperstache/books/{{ $shelf }}" target="_blank" rel="noopener">See more →</a>
+    <a href="https://bookwyrm.social/user/paperstache/books/{{ $shelf }}" target="_blank" rel="noopener">
+      See more →
+    </a>
   </p>
 {{- end -}}
 </div>
